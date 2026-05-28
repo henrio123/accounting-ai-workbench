@@ -1,0 +1,18 @@
+{
+  "name": "03_old_invoice_rule",
+  "description": "Old invoice should trigger the R020 warn rule and decision review.",
+  "input_file": "examples/invoices/03_old_invoice.txt",
+  "today": "2026-05-01",
+  "expected": {
+    "decision": "review",
+    "must_contain_rules": ["R020_invoice_too_old"],
+    "must_not_contain_rules": [
+      "R001_required_vendor",
+      "R002_required_invoice_number"
+    ],
+    "invoice_fields": {
+      "vendor_name": "Fictional Equipment Rental OU",
+      "currency": "EUR"
+    }
+  }
+}

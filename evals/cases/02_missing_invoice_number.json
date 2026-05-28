@@ -1,0 +1,16 @@
+{
+  "name": "02_missing_invoice_number",
+  "description": "Invoice with no invoice number should be rejected by R002.",
+  "input_file": "examples/invoices/02_missing_invoice_number.txt",
+  "today": "2026-05-01",
+  "expected": {
+    "decision": "reject",
+    "must_contain_rules": ["R002_required_invoice_number"],
+    "must_not_contain_rules": [],
+    "invoice_fields": {
+      "vendor_name": "Sample Travel Services OU",
+      "invoice_number": null,
+      "currency": "EUR"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+Vendor: Sample Travel Services OU
+Registry code: REG00000000
+VAT ID: DEMO_VAT_000000000
+Invoice date: 2026-03-20
+Due date: 2026-04-20
+Currency: EUR
+Category: travel
+
+Line items:
+- Synthetic train ticket, demo route A to B | 1 | 45.00 | 45.00
+
+Subtotal: 45.00
+VAT amount: 9.00
+Total: 54.00

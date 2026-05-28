@@ -1,0 +1,15 @@
+Vendor: Example Consulting OU
+Registry code: REG00000000
+VAT ID: DEMO_VAT_000000000
+Invoice number: DEMO-2026-0044
+Invoice date: 2026-04-01
+Due date: 2026-05-01
+Currency: ZZZ
+Category: consulting
+
+Line items:
+- Synthetic advisory session, demo topic | 2 | 150.00 | 300.00
+
+Subtotal: 300.00
+VAT amount: 0.00
+Total: 300.00

@@ -1,0 +1,8 @@
+Vendor: Test Vendor OU
+Invoice number: DEMO-2026-0500
+Currency: EUR
+
+Line items:
+- Synthetic catch-all line item, demo only | 1 | 12.34 | 12.34
+
+Total: 12.34

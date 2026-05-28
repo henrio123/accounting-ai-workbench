@@ -1,0 +1,22 @@
+{
+  "name": "01_basic_extraction",
+  "description": "Well-formed synthetic invoice should approve under demo rules.",
+  "input_file": "examples/invoices/01_simple_invoice.txt",
+  "today": "2026-05-01",
+  "expected": {
+    "decision": "approve",
+    "must_contain_rules": [],
+    "must_not_contain_rules": [
+      "R001_required_vendor",
+      "R002_required_invoice_number",
+      "R003_required_invoice_date",
+      "R004_required_total",
+      "R011_currency_unsupported"
+    ],
+    "invoice_fields": {
+      "vendor_name": "Demo Office Supplies OU",
+      "invoice_number": "DEMO-2026-0001",
+      "currency": "EUR"
+    }
+  }
+}

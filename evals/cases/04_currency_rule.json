@@ -1,0 +1,15 @@
+{
+  "name": "04_currency_rule",
+  "description": "Unsupported currency should trigger R011 and be rejected.",
+  "input_file": "examples/invoices/04_unsupported_currency.txt",
+  "today": "2026-05-01",
+  "expected": {
+    "decision": "reject",
+    "must_contain_rules": ["R011_currency_unsupported"],
+    "must_not_contain_rules": [],
+    "invoice_fields": {
+      "vendor_name": "Example Consulting OU",
+      "currency": "ZZZ"
+    }
+  }
+}

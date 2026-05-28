@@ -1,0 +1,16 @@
+Vendor: Demo Office Supplies OU
+Registry code: REG00000000
+VAT ID: DEMO_VAT_000000000
+Invoice number: DEMO-2026-0001
+Invoice date: 2026-04-15
+Due date: 2026-05-15
+Currency: EUR
+Category: office_supplies
+
+Line items:
+- Synthetic A4 paper ream | 5 | 4.00 | 20.00
+- Synthetic blue ink pens, pack of 10 | 2 | 6.00 | 12.00
+
+Subtotal: 32.00
+VAT amount: 6.40
+Total: 38.40
